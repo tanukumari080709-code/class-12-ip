@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 12 Informatics Practices Resource</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">IP Notes <span>Class 12</span></div>
+        <ul class="nav-links">
+            <li><a href="#notes">Chapter-wise Notes</a></li>
+            <li><a href="#snippets">Python/Pandas Code</a></li>
+            <li><a href="#sql">SQL Query Bank</a></li>
+            <li><a href="#projects">Practical Projects</a></li>
+            <li><a href="#papers">Previous Year Papers</a></li>
+        </ul>
+        <div class="theme-wrapper">
+            <select id="themeSelect" class="theme-select">
+                <option value="blue">Blue Theme</option>
+                <option value="dark">Dark Theme</option>
+                <option value="light">Light Theme</option>
+                <option value="green">Green Theme</option>
+            </select>
+        </div>
+        <div class="mobile-menuBtn">☰</div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Master Informatics Practices</h1>
+            <p>Your ultimate resource for CBSE Class 12 IP. Everything you need to score a perfect 100.</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search topics (e.g., DataFrames, Networking)...">
+                <button id="searchBtn">🔍</button>
+            </div>
+            <div id="searchResults" class="search-results hidden"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="quick-revision" class="section-container">
+            <h2>⚡ Quick Revision</h2>
+            <div class="revision-grid">
+                <div class="revision-card">
+                    <h3>Data Handling</h3>
+                    <ul>
+                        <li><strong>Series:</strong> 1D array-like object (size immutable, values mutable).</li>
+                        <li><strong>DataFrame:</strong> 2D tabular data structure (size and values mutable).</li>
+                        <li><strong>Matplotlib:</strong> Used for data visualization (line, bar, histogram).</li>
+                    </ul>
+                </div>
+                <div class="revision-card">
+                    <h3>Database Query (SQL)</h3>
+                    <ul>
+                        <li><strong>Aggregate Functions:</strong> MAX, MIN, AVG, SUM, COUNT.</li>
+                        <li><strong>GROUP BY:</strong> Groups rows sharing a property. Used with HAVING.</li>
+                        <li><strong>Joins:</strong> Equi-join combines records based on a common column.</li>
+                    </ul>
+                </div>
+                <div class="revision-card">
+                    <h3>Computer Networks</h3>
+                    <ul>
+                        <li><strong>Topologies:</strong> Star, Bus, Ring, Mesh, Tree.</li>
+                        <li><strong>Devices:</strong> Hub, Switch, Router, Modem, Gateway.</li>
+                        <li><strong>Web:</strong> URL, WWW, Web Hosting, Static vs Dynamic Sites.</li>
+                    </ul>
+                </div>
+                <div class="revision-card">
+                    <h3>Societal Impacts</h3>
+                    <ul>
+                        <li><strong>E-Waste:</strong> Proper disposal and recycling of electronics.</li>
+                        <li><strong>IPR:</strong> Intellectual Property Rights (Copyright, Patent, Trademark).</li>
+                        <li><strong>Cyber Laws:</strong> IT Act addresses cybercrime like phishing.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="notes" class="section-container bg-light">
+            <h2>📘 Chapter-wise Notes</h2>
+            <div class="notes-accordion">
+                <details class="chapter-item" open>
+                    <summary>Unit 1: Data Handling using Pandas and Data Visualization</summary>
+                    <div class="chapter-content">
+                        <h4>Introduction to Pandas</h4>
+                        <p>Pandas is a powerful Python library used for data manipulation and analysis.</p>
+                        <h4>Series</h4>
+                        <p>Creation of Series from ndarray, dictionary, scalar value. Mathematical operations, Head and Tail functions.</p>
+                        <h4>DataFrames</h4>
+                        <p>Creation from dictionary of Series, list of dictionaries. Operations on rows and columns (add, select, delete, rename).</p>
+                        <h4>Data Visualization</h4>
+                        <p>Using Matplotlib.pyplot for Line plot, Bar graph, and Histogram. Customizing plots with labels, titles, and legends.</p>
+                    </div>
+                </details>
+                <details class="chapter-item">
+                    <summary>Unit 2: Database Query using SQL</summary>
+                    <div class="chapter-content">
+                        <h4>Math & Aggregate Functions</h4>
+                        <p>Application of MAX, MIN, AVG, SUM, COUNT functions on database tables.</p>
+                        <h4>Filtering and Grouping</h4>
+                        <p>Using GROUP BY, HAVING, and ORDER BY clauses effectively.</p>
+                        <h4>Joins</h4>
+                        <p>Joining two tables to fetch combined data using common columns.</p>
+                    </div>
+                </details>
+                <details class="chapter-item">
+                    <summary>Unit 3: Introduction to Computer Networks</summary>
+                    <div class="chapter-content">
+                        <h4>Network Types</h4>
+                        <p>PAN, LAN, MAN, WAN.</p>
+                        <h4>Topologies and Devices</h4>
+                        <p>Star, Bus, Tree, Mesh. Modem, Ethernet Card, RJ45, Repeater, Hub, Switch, Router, Gateway.</p>
+                        <h4>Internet & Web</h4>
+                        <p>URL, WWW, Email, Chat, VoIP. Websites vs Web Pages.</p>
+                    </div>
+                </details>
+                <details class="chapter-item">
+                    <summary>Unit 4: Societal Impacts</summary>
+                    <div class="chapter-content">
+                        <h4>Digital Footprints</h4>
+                        <p>Active and passive digital footprints, net etiquette.</p>
+                        <h4>Security and Laws</h4>
+                        <p>FOSS, Cybercrimes, phishing, cyber bullying, IT Act.</p>
+                        <h4>Environmental Concerns</h4>
+                        <p>E-waste management and health concerns related to technology use.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section id="snippets" class="section-container">
+            <h2>💻 Python/Pandas Code Snippets</h2>
+            <div class="code-block">
+                <h4>Create a DataFrame</h4>
+                <pre><code>import pandas as pd
+data = {'Name': ['Aman', 'Bhavya', 'Charu'], 'Marks': [95, 89, 92]}
+df = pd.DataFrame(data)
+print(df)</code></pre>
+            </div>
+            <div class="code-block">
+                <h4>Plotting a Bar Chart</h4>
+                <pre><code>import matplotlib.pyplot as plt
+plt.bar(df['Name'], df['Marks'], color='blue')
+plt.title('Student Marks')
+plt.xlabel('Names')
+plt.ylabel('Scores')
+plt.show()</code></pre>
+            </div>
+        </section>
+
+        <section id="sql" class="section-container bg-light">
+            <h2>🗄️ SQL Query Bank</h2>
+            <div class="code-block sql-block">
+                <h4>Find average marks grouped by stream</h4>
+                <pre><code>SELECT Stream, AVG(Marks) 
+FROM Student 
+GROUP BY Stream;</code></pre>
+            </div>
+            <div class="code-block sql-block">
+                <h4>Joining Student and Department Tables</h4>
+                <pre><code>SELECT S.Name, D.DeptName 
+FROM Student S, Department D 
+WHERE S.DeptId = D.DeptId;</code></pre>
+            </div>
+        </section>
+
+        <section id="projects" class="section-container">
+            <h2>🚀 Practical Projects</h2>
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>A complete frontend-backend project using Python Pandas to analyze student performance and matplotlib to visualize the results. Integrates with CSVs for data storage.</p>
+            </div>
+            <div class="project-card">
+                <h3>E-Waste Awareness Dashboard</h3>
+                <p>Analyze simulated data of electronic waste production over the years using SQL queries and visual plotting.</p>
+            </div>
+        </section>
+
+        <section id="papers" class="section-container bg-light">
+            <h2>📄 Previous Year Papers</h2>
+            <p>Practice makes perfect. Review the past examination questions.</p>
+            <ul class="paper-list">
+                <li><a href="#">CBSE IP Board Exam 2023 - Term 2 Set 1</a></li>
+                <li><a href="#">CBSE IP Board Exam 2022 - Term 1 MCQ</a></li>
+                <li><a href="#">CBSE IP Board Exam 2020 - Full Paper</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Class 12 IP Notes Platform. Designed for Success.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
